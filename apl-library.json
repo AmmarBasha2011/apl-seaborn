@@ -1,0 +1,20 @@
+{
+  "name": "seaborn",
+  "package": "seaborn",
+  "version": "1.0.0",
+  "title": "مكتبة seaborn — رسوم إحصائية للغة APL",
+  "description": "رسوم إحصائية. كلمات عربية للغة APL تلف حزمة seaborn.",
+  "entry": "seaborn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "seaborn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "seaborn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-seaborn"
+}
